@@ -1,5 +1,4 @@
-"Classic" Readability Formulas
-------------------------------
+# "Classic" Readability Formulas
 
 These are mainly based off of words length or syllables (and Dale uses a
 reference list).
@@ -165,8 +164,7 @@ dale_chall_readability_score(text)
 
 \[<https://en.wikipedia.org/wiki/Dale%E2%80%93Chall_readability_formula>\]
 
-More Complex Ideas
-------------------
+# More Complex Ideas
 
 The above are simple. There may be other, more machine-learning methods
 to quantify.
